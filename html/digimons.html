@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Digimons - Digidex</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <a href="inicio.html"> Início </a>
+
+        <a href="digimons.html"> Digimons </a>
+
+        <a href="favoritos.html"> Favoritos </a>
+
+        <a href="explorar.html"> Explorar </a>
+
+        <a href="estatistica.html"> Estatística </a>
+
+        <a href="configuracoes.html"> Configurações </a>
+      </nav>
+    </header>
+
+    <main class="pagina-digimons">
+      <h1>Digidex</h1>
+
+      <section class="secao-lista-digimons">
+        <h2>Lista de Digimons</h2>
+
+        <div class="ordenacao">
+          <label for="ordem">Ordenar por:</label>
+          <select id="ordem">
+            <option value="original">Ordem original da API</option>
+            <option value="nome-asc">Nome (A–Z)</option>
+            <option value="nome-desc">Nome (Z–A)</option>
+            <option value="id-asc">ID (crescente)</option>
+            <option value="id-desc">ID (decrescente)</option>
+          </select>
+          <button type="button" id="carregar-mais">Carregar mais</button>
+          <button type="button" id="carregar-todos">Carregar todos</button>
+        </div>
+
+        <p id="status-lista" role="status" aria-live="polite"></p>
+        <div class="digimons" id="lista-digimons"></div>
+      </section>
+    </main>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>

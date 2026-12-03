@@ -1,0 +1,303 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
+}
+
+/* MENU */
+
+header {
+    background-color: #222;
+    height: 60px;
+    padding: 0 20px;
+
+    display: flex;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #ccc;
+}
+
+/* CONTEÚDO */
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+main h2 {
+    margin-bottom: 25px;
+}
+
+/* PESQUISA */
+
+form {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-bottom: 30px;
+}
+
+form input {
+    padding: 10px;
+    width: 250px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+form button {
+    padding: 10px 15px;
+
+    border: none;
+    border-radius: 6px;
+
+    background-color: #333;
+    color: white;
+
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #555;
+}
+
+/* CARDS */
+
+.digimons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.digimon {
+    background-color: white;
+
+    width: 250px;
+    padding: 20px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+
+    transition: 0.2s;
+}
+
+.digimon:hover {
+    transform: translateY(-5px);
+}
+
+.digimon h2 {
+    margin-bottom: 10px;
+}
+
+.digimon p {
+    color: #555;
+}
+
+/* IMAGENS */
+
+.imagem {
+    width: 100%;
+    height: 200px;
+
+    background-color: #ddd;
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #777;
+}
+
+.imagem img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* BOTÕES */
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+
+    border: none;
+    border-radius: 6px;
+
+    background-color: #333;
+    color: white;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+/* CAIXAS */
+
+main > div:not(.digimons) {
+    background-color: white;
+
+    padding: 20px;
+    margin: 20px auto;
+
+    border-radius: 12px;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 800px) {
+
+    header {
+        height: auto;
+        padding: 15px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    form {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    form input {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+
+/* Botões Próximo / Anterior / Me surpreenda (Guia 3/7) */
+
+.navegacao {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* ORGANIZAÇÃO DA PÁGINA DE DIGIMONS */
+.pagina-digimons {
+    max-width: 1200px;
+}
+
+.area-pesquisa {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    gap: 30px;
+    align-items: start;
+    margin: 25px 0 45px;
+    text-align: left;
+}
+
+.painel-pesquisa,
+.area-resultado {
+    background-color: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.painel-pesquisa h2,
+.area-resultado h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.painel-pesquisa form {
+    flex-direction: column;
+    align-items: stretch;
+    margin-bottom: 18px;
+}
+
+.painel-pesquisa form input {
+    width: 100%;
+}
+
+.painel-pesquisa form button {
+    width: 100%;
+    margin: 0;
+}
+
+.painel-pesquisa .navegacao {
+    flex-direction: column;
+    gap: 5px;
+}
+
+.painel-pesquisa .navegacao button {
+    width: 100%;
+    margin: 0;
+}
+
+.area-resultado {
+    min-height: 300px;
+    text-align: center;
+}
+
+.area-resultado .digimons {
+    justify-content: center;
+}
+
+.secao-lista-digimons {
+    margin-top: 35px;
+}
+
+.secao-lista-digimons .ordenacao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+@media (max-width: 800px) {
+    .area-pesquisa {
+        grid-template-columns: 1fr;
+    }
+
+    .painel-pesquisa {
+        width: 100%;
+    }
+}
