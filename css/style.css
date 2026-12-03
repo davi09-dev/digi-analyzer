@@ -213,6 +213,7 @@ button:disabled {
     opacity: 0.6;
     cursor: not-allowed;
 }
+<<<<<<< HEAD
 
 
 /* ORGANIZAÇÃO DA PÁGINA DE DIGIMONS */
@@ -301,3 +302,5 @@ button:disabled {
         width: 100%;
     }
 }
+=======
+>>>>>>> a7b8f09e5dc22758b63f50ccf9c5d66f609f53d1
