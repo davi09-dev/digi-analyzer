@@ -46,7 +46,6 @@ Digidex/
 ├── css/
 │   └── style.css
 │
-├── docs/
 │
 ├── html/
 │   ├── inicio.html
